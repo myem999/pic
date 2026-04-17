@@ -1,0 +1,63 @@
+proxies:
+  - name: IDNATA
+    server: 104.17.3.81
+    port: 443
+    type: vmess
+    uuid: 7cbebfc4-cde6-4beb-93f3-914558f16717
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: fzind-vvip.vpnpro.me
+    network: ws
+    ws-opts:
+      path: /vmess
+      headers:
+        Host: fzind-vvip.vpnpro.me
+    udp: true
+  - name: IDPUSAT
+    server: 104.17.3.81
+    port: 443
+    type: vless
+    uuid: 5ec63a95-b072-43c5-8b51-7ec9ec9a59fc
+    cipher: none
+    tls: true
+    skip-cert-verify: true
+    servername: tn1r.eu.cc
+    network: ws
+    ws-opts:
+      path: /id-pusat
+      headers:
+        Host: tn1r.eu.cc
+    udp: true
+  - name: SGVVIP
+    server: 104.17.3.81
+    port: 443
+    type: vmess
+    uuid: 13fb3cf1-4072-44dc-ba12-e95b1fe02d72
+    alterId: 0
+    cipher: auto
+    tls: true
+    skip-cert-verify: true
+    servername: ruangguru.sbs
+    network: ws
+    ws-opts:
+      path: /simple-build-to-web3/buy-vmess-ws-pm-telegram-at-synricha
+      headers:
+        Host: ruangguru.sbs
+    udp: true
+  - name: SGMELBI
+    server: 104.17.3.81
+    port: 443
+    type: vless
+    uuid: 765fe83f-168c-4a63-9c21-79f6d648ea89
+    cipher: none
+    tls: true
+    skip-cert-verify: true
+    servername: tn1r.eu.cc
+    network: ws
+    ws-opts:
+      path: /sg-melbi
+      headers:
+        Host: tn1r.eu.cc
+    udp: true
